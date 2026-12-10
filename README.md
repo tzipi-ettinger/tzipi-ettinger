@@ -8,7 +8,7 @@
 
 ---
 
-### 💡 About Me
+### About Me
 
 - 🧠 Passionate about **AI engineering** – LLMs, agentic workflows, RAG and document intelligence
 - 🌐 Building **scalable web systems** end to end – from backend APIs and microservices to modern React frontends
@@ -18,7 +18,7 @@
 
 ---
 
-### 💼 Experience
+### Experience
 
 **Full-Stack Developer (Practicum) · Gemit** — *2026 – Present*<br>
 <sub>Startup for diamond trading and financing</sub>
@@ -40,7 +40,7 @@
 
 ---
 
-### 🛠️ Tech Stack
+### Tech Stack
 
 <div align="center">
 
@@ -65,6 +65,6 @@
 
 <div align="center">
 
-⭐ Thanks for visiting my profile!
+Thanks for visiting my profile!
 
 </div>
