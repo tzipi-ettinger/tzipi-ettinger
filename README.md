@@ -68,6 +68,10 @@
 
 <img src="https://skillicons.dev/icons?i=git,github,bitbucket,postman,windows,linux,bash&theme=dark" />
 
+**AI & LLM:** OpenAI API · Google Gemini API · LLMs · AI Agents · RAG<br>
+**AI Development Tools:** Claude Code · GitHub Copilot · Cursor · Amazon Q<br>
+**Security:** JWT & JWKS · Authentication & Authorization · Auth0
+
 </div>
 
 ---
