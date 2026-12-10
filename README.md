@@ -1,16 +1,48 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**tzipi-ettinger/tzipi-ettinger** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<img src="./profile.svg" alt="profile.json – Tzipora Etinger, Software Developer" />
 
-Here are some ideas to get you started:
+**Full-Stack & AI Engineer** · Python · C# · React · FastAPI · LLMs
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+</div>
+
+---
+
+### 💡 About Me
+
+- 🧠 Passionate about **AI engineering** – LLMs, agentic workflows, RAG and document intelligence
+- 🌐 Building **scalable web systems** end to end – from backend APIs and microservices to modern React frontends
+- ☁️ Experienced with **containerization and cloud deployment** using Docker
+- 📈 Background in **machine learning** – classical algorithms, data preprocessing and model evaluation
+- 🌱 Always learning and exploring new technologies
+
+---
+
+### 🛠️ Tech Stack
+
+<div align="center">
+
+**Languages**
+
+<img src="https://skillicons.dev/icons?i=python,cs,ts,js,html,css&theme=dark" />
+
+**Frameworks & Libraries**
+
+<img src="https://skillicons.dev/icons?i=dotnet,react,fastapi,nodejs,express,sklearn&theme=dark" />
+
+**Databases, DevOps & Tools**
+
+<img src="https://skillicons.dev/icons?i=postgres,mongodb,redis,docker,git,github,vscode,visualstudio&theme=dark" />
+
+</div>
+
+**AI & LLMs:** OpenAI GPT · Google Gemini · Agentic AI · RAG · Prompt Engineering<br>
+**Architecture:** Microservices · Event-Driven (Dapr, Pub/Sub) · N-Tier · REST APIs
+
+---
+
+<div align="center">
+
+⭐ Thanks for visiting my profile!
+
+</div>
