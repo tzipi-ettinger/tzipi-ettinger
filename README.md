@@ -44,24 +44,31 @@
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=cs,py,java,js,ts,cpp,c&theme=dark" /><br><br>
-<img src="https://skillicons.dev/icons?i=dotnet,fastapi,nodejs,nextjs,react,vite,html,css&theme=dark" /><br><br>
-<img src="https://skillicons.dev/icons?i=postgres,mongodb,azure,aws,docker,githubactions,vercel,supabase&theme=dark" /><br><br>
+**Programming Languages**
+
+<img src="https://skillicons.dev/icons?i=cs,py,java,js,ts,cpp,c&theme=dark" />
+
+**Backend**
+
+<img src="https://skillicons.dev/icons?i=dotnet,fastapi,nodejs,nextjs&theme=dark" />
+
+**Frontend**
+
+<img src="https://skillicons.dev/icons?i=react,vite,html,css&theme=dark" />
+
+**Databases**
+
+<img src="https://skillicons.dev/icons?i=postgres,mongodb&theme=dark" />
+
+**Cloud & Infrastructure**
+
+<img src="https://skillicons.dev/icons?i=azure,aws,docker,githubactions,vercel,supabase&theme=dark" />
+
+**Tools & Environments**
+
 <img src="https://skillicons.dev/icons?i=git,github,bitbucket,postman,windows,linux,bash&theme=dark" />
 
 </div>
-
-| Category | Skills |
-|----------|--------|
-| **Programming Languages** | C#, Python, Java, JavaScript, TypeScript, C++, C |
-| **Backend** | .NET Core, FastAPI, Node.js, Next.js, Entity Framework, REST APIs, OOP |
-| **Frontend** | React, Vite, HTML5, CSS3 |
-| **AI & LLM** | OpenAI API, Google Gemini API, LLMs, AI Agents, RAG |
-| **Databases** | SQL Server, MongoDB, PostgreSQL |
-| **Cloud & Infrastructure** | Azure, AWS S3, Lambda, Docker, CI/CD, Vercel, Render, Supabase |
-| **Tools & Environments** | Git, GitHub, Bitbucket, Jira, Postman, Swagger, Windows, Linux, Bash |
-| **AI Development Tools** | Claude Code, GitHub Copilot, Cursor, Amazon Q |
-| **Security** | JWT & JWKS, Authentication & Authorization, Auth0 |
 
 ---
 
