@@ -44,22 +44,24 @@
 
 <div align="center">
 
-**Languages**
-
-<img src="https://skillicons.dev/icons?i=python,cs,ts,js,html,css&theme=dark" />
-
-**Frameworks & Libraries**
-
-<img src="https://skillicons.dev/icons?i=dotnet,react,nextjs,fastapi,nodejs,express,sklearn&theme=dark" />
-
-**Databases, DevOps & Tools**
-
-<img src="https://skillicons.dev/icons?i=postgres,mongodb,redis,docker,aws,git,github,vscode,visualstudio&theme=dark" />
+<img src="https://skillicons.dev/icons?i=cs,py,java,js,ts,cpp,c&theme=dark" /><br><br>
+<img src="https://skillicons.dev/icons?i=dotnet,fastapi,nodejs,nextjs,react,vite,html,css&theme=dark" /><br><br>
+<img src="https://skillicons.dev/icons?i=postgres,mongodb,azure,aws,docker,githubactions,vercel,supabase&theme=dark" /><br><br>
+<img src="https://skillicons.dev/icons?i=git,github,bitbucket,postman,windows,linux,bash&theme=dark" />
 
 </div>
 
-**AI & LLMs:** OpenAI GPT · Google Gemini · Agentic AI · RAG · Prompt Engineering<br>
-**Architecture:** Microservices · Event-Driven (Dapr, Pub/Sub) · N-Tier · REST APIs
+| Category | Skills |
+|----------|--------|
+| **Programming Languages** | C#, Python, Java, JavaScript, TypeScript, C++, C |
+| **Backend** | .NET Core, FastAPI, Node.js, Next.js, Entity Framework, REST APIs, OOP |
+| **Frontend** | React, Vite, HTML5, CSS3 |
+| **AI & LLM** | OpenAI API, Google Gemini API, LLMs, AI Agents, RAG |
+| **Databases** | SQL Server, MongoDB, PostgreSQL |
+| **Cloud & Infrastructure** | Azure, AWS S3, Lambda, Docker, CI/CD, Vercel, Render, Supabase |
+| **Tools & Environments** | Git, GitHub, Bitbucket, Jira, Postman, Swagger, Windows, Linux, Bash |
+| **AI Development Tools** | Claude Code, GitHub Copilot, Cursor, Amazon Q |
+| **Security** | JWT & JWKS, Authentication & Authorization, Auth0 |
 
 ---
 
