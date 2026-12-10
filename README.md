@@ -2,8 +2,6 @@
 
 <img src="./profile.svg" alt="profile.json – Tzipora Etinger, Software Developer" />
 
-**Full-Stack & AI Engineer** · Python · C# · React · FastAPI · LLMs
-
 </div>
 
 ---
