@@ -10,11 +10,11 @@
 
 ### About Me
 
-- 🧠 Passionate about **AI engineering** – LLMs, agentic workflows, RAG and document intelligence
-- 🌐 Building **scalable web systems** end to end – from backend APIs and microservices to modern React frontends
-- ☁️ Experienced with **containerization and cloud deployment** using Docker
-- 📈 Background in **machine learning** – classical algorithms, data preprocessing and model evaluation
-- 🌱 Always learning and exploring new technologies
+- Passionate about **AI engineering** – LLMs, agentic workflows, RAG and document intelligence
+- Building **scalable web systems** end to end – from backend APIs and microservices to modern React frontends
+- Experienced with **containerization and cloud deployment** using Docker
+- Background in **machine learning** – classical algorithms, data preprocessing and model evaluation
+- Always learning and exploring new technologies
 
 ---
 
